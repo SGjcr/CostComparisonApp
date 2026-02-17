@@ -1,0 +1,53 @@
+:root {
+  --color-bg: #121212;
+  --color-bg-elevated: #141414;
+  --color-surface: #161616;
+  --color-accent: #FFC107;
+  --color-accent-rgb: 255, 193, 7;
+  --color-border: #27272a;
+  --color-muted: #71717a;
+}
+
+body {
+  background-color: var(--color-bg);
+}
+
+.accent-glow {
+  box-shadow: 0 0 15px rgba(var(--color-accent-rgb), 0.25);
+}
+
+.accent-glow-strong {
+  box-shadow: 0 0 20px rgba(var(--color-accent-rgb), 0.35);
+}
+
+/* Hide Mapbox overlays (logo, attribution) */
+.mapbox-container .mapboxgl-ctrl-attrib,
+.mapbox-container .mapboxgl-ctrl-logo {
+  display: none !important;
+}
+
+/* Details panel: scroll only this area, stylized scrollbar */
+.details-panel {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.details-panel::-webkit-scrollbar {
+  width: 6px;
+}
+.details-panel::-webkit-scrollbar-track {
+  background: var(--color-bg);
+  border-left: 1px solid var(--color-border);
+}
+.details-panel::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 3px;
+}
+.details-panel::-webkit-scrollbar-thumb:hover {
+  background: #e6ac00;
+}
+@supports (scrollbar-width: thin) {
+  .details-panel {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-accent) var(--color-bg);
+  }
+}

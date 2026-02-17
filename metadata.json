@@ -1,0 +1,5 @@
+{
+  "name": "AquaCore System Explorer",
+  "description": "A high-fidelity dashboard for analyzing industrial wastewater treatment components with 3D visualization and real-time performance metrics.",
+  "requestFramePermissions": []
+}
